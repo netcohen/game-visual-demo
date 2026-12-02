@@ -8,6 +8,7 @@ makes a thumbnail per style, and writes catalog.json, which the page reads.
 Re-run it whenever new furniture lands on dev-assets; nothing else needs editing
 unless a new model or look needs a Hebrew name (tools/names.json).
 """
+import hashlib
 import json
 import re
 import shutil
@@ -108,6 +109,10 @@ def main(src: Path):
 
             tier, model, look = parse(cat, rel)
             base = f"assets/{cat}/{sid}/"
+
+            def url(name):  # content hash in the URL, so an updated image is never served from cache
+                h = hashlib.sha1((out / name).read_bytes()).hexdigest()[:10]
+                return f"{base}{name}?h={h}"
             bb = layer.split()[3].point(lambda a: 255 if a > 24 else 0).getbbox()
             styles.append({
                 "id": sid,
@@ -118,10 +123,10 @@ def main(src: Path):
                 "modelName": names["models"].get(f"{cat}/{model}", model),
                 "look": look,
                 "lookName": names["looks"].get(look, look) if look else None,
-                "layer": base + "layer.png",
-                "shadow": base + "shadow.png",
-                "light": base + "light.png" if light_f else None,
-                "thumb": base + "thumb.jpg",
+                "layer": url("layer.png"),
+                "shadow": url("shadow.png"),
+                "light": url("light.png") if light_f else None,
+                "thumb": url("thumb.jpg"),
             })
             print(f"{cat}/{rel}")
         if not styles:
@@ -134,7 +139,8 @@ def main(src: Path):
             default = styles[0]["id"]
         cats.append({"id": cat, "name": meta["name"], "default": default, "styles": styles})
 
-    catalog = {"room": "assets/room.png", "width": W, "height": H, "categories": cats}
+    room_h = hashlib.sha1((ASSETS / "room.png").read_bytes()).hexdigest()[:10]
+    catalog = {"room": f"assets/room.png?h={room_h}", "width": W, "height": H, "categories": cats}
     (ROOT / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1), encoding="utf-8")
     # bump the version on the CSS/JS links so browsers fetch the new files
     import time

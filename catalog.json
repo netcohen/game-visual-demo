@@ -1,5 +1,5 @@
 {
- "room": "assets/room.png",
+ "room": "assets/room.png?h=de4f2d6d1e",
  "width": 1536,
  "height": 864,
  "categories": [
@@ -22,10 +22,10 @@
      "modelName": "שולחן מתקפל ומחשב",
      "look": null,
      "lookName": null,
-     "layer": "assets/desks/basic/layer.png",
-     "shadow": "assets/desks/basic/shadow.png",
-     "light": "assets/desks/basic/light.png",
-     "thumb": "assets/desks/basic/thumb.jpg"
+     "layer": "assets/desks/basic/layer.png?h=03b7f2bd01",
+     "shadow": "assets/desks/basic/shadow.png?h=4f78259965",
+     "light": "assets/desks/basic/light.png?h=19b92be733",
+     "thumb": "assets/desks/basic/thumb.jpg?h=1573ab511a"
     }
    ]
   },
@@ -48,10 +48,10 @@
      "modelName": "מיטה תלויה",
      "look": null,
      "lookName": null,
-     "layer": "assets/beds/basic/layer.png",
-     "shadow": "assets/beds/basic/shadow.png",
+     "layer": "assets/beds/basic/layer.png?h=e17df4a1db",
+     "shadow": "assets/beds/basic/shadow.png?h=1ce00bc03a",
      "light": null,
-     "thumb": "assets/beds/basic/thumb.jpg"
+     "thumb": "assets/beds/basic/thumb.jpg?h=98f74ae5af"
     },
     {
      "id": "tier2_box-N",
@@ -67,10 +67,10 @@
      "modelName": "מיטת ארגז",
      "look": "N",
      "lookName": "ניטרלי",
-     "layer": "assets/beds/tier2_box-N/layer.png",
-     "shadow": "assets/beds/tier2_box-N/shadow.png",
+     "layer": "assets/beds/tier2_box-N/layer.png?h=ff62057f46",
+     "shadow": "assets/beds/tier2_box-N/shadow.png?h=4988230895",
      "light": null,
-     "thumb": "assets/beds/tier2_box-N/thumb.jpg"
+     "thumb": "assets/beds/tier2_box-N/thumb.jpg?h=aa14cfa3c0"
     },
     {
      "id": "tier2_box-F",
@@ -86,10 +86,10 @@
      "modelName": "מיטת ארגז",
      "look": "F",
      "lookName": "בהיר",
-     "layer": "assets/beds/tier2_box-F/layer.png",
-     "shadow": "assets/beds/tier2_box-F/shadow.png",
+     "layer": "assets/beds/tier2_box-F/layer.png?h=222401075f",
+     "shadow": "assets/beds/tier2_box-F/shadow.png?h=526009367a",
      "light": null,
-     "thumb": "assets/beds/tier2_box-F/thumb.jpg"
+     "thumb": "assets/beds/tier2_box-F/thumb.jpg?h=688ddb7b2b"
     },
     {
      "id": "tier2_box-M",
@@ -105,10 +105,10 @@
      "modelName": "מיטת ארגז",
      "look": "M",
      "lookName": "כהה",
-     "layer": "assets/beds/tier2_box-M/layer.png",
-     "shadow": "assets/beds/tier2_box-M/shadow.png",
+     "layer": "assets/beds/tier2_box-M/layer.png?h=cc99afc35a",
+     "shadow": "assets/beds/tier2_box-M/shadow.png?h=4c533ab98a",
      "light": null,
-     "thumb": "assets/beds/tier2_box-M/thumb.jpg"
+     "thumb": "assets/beds/tier2_box-M/thumb.jpg?h=ddbe49ff96"
     },
     {
      "id": "tier2_bunk-N",
@@ -124,10 +124,10 @@
      "modelName": "דרגש קצינים",
      "look": "N",
      "lookName": "ניטרלי",
-     "layer": "assets/beds/tier2_bunk-N/layer.png",
-     "shadow": "assets/beds/tier2_bunk-N/shadow.png",
+     "layer": "assets/beds/tier2_bunk-N/layer.png?h=e56122f06a",
+     "shadow": "assets/beds/tier2_bunk-N/shadow.png?h=260b69b581",
      "light": null,
-     "thumb": "assets/beds/tier2_bunk-N/thumb.jpg"
+     "thumb": "assets/beds/tier2_bunk-N/thumb.jpg?h=f9848fe26f"
     },
     {
      "id": "tier2_bunk-F",
@@ -143,10 +143,10 @@
      "modelName": "דרגש קצינים",
      "look": "F",
      "lookName": "בהיר",
-     "layer": "assets/beds/tier2_bunk-F/layer.png",
-     "shadow": "assets/beds/tier2_bunk-F/shadow.png",
+     "layer": "assets/beds/tier2_bunk-F/layer.png?h=75c70348ad",
+     "shadow": "assets/beds/tier2_bunk-F/shadow.png?h=1b6f428c93",
      "light": null,
-     "thumb": "assets/beds/tier2_bunk-F/thumb.jpg"
+     "thumb": "assets/beds/tier2_bunk-F/thumb.jpg?h=ec8f6d3085"
     },
     {
      "id": "tier2_bunk-M",
@@ -162,10 +162,10 @@
      "modelName": "דרגש קצינים",
      "look": "M",
      "lookName": "כהה",
-     "layer": "assets/beds/tier2_bunk-M/layer.png",
-     "shadow": "assets/beds/tier2_bunk-M/shadow.png",
+     "layer": "assets/beds/tier2_bunk-M/layer.png?h=bcb7ed4748",
+     "shadow": "assets/beds/tier2_bunk-M/shadow.png?h=48b606018e",
      "light": null,
-     "thumb": "assets/beds/tier2_bunk-M/thumb.jpg"
+     "thumb": "assets/beds/tier2_bunk-M/thumb.jpg?h=a4c1ff9326"
     },
     {
      "id": "tier3_captain-N",
@@ -181,10 +181,10 @@
      "modelName": "מיטת קפטן",
      "look": "N",
      "lookName": "ניטרלי",
-     "layer": "assets/beds/tier3_captain-N/layer.png",
-     "shadow": "assets/beds/tier3_captain-N/shadow.png",
+     "layer": "assets/beds/tier3_captain-N/layer.png?h=35e22f5429",
+     "shadow": "assets/beds/tier3_captain-N/shadow.png?h=7105402608",
      "light": null,
-     "thumb": "assets/beds/tier3_captain-N/thumb.jpg"
+     "thumb": "assets/beds/tier3_captain-N/thumb.jpg?h=b7c613c3d5"
     },
     {
      "id": "tier3_captain-F",
@@ -200,10 +200,10 @@
      "modelName": "מיטת קפטן",
      "look": "F",
      "lookName": "בהיר",
-     "layer": "assets/beds/tier3_captain-F/layer.png",
-     "shadow": "assets/beds/tier3_captain-F/shadow.png",
+     "layer": "assets/beds/tier3_captain-F/layer.png?h=6c6d124b06",
+     "shadow": "assets/beds/tier3_captain-F/shadow.png?h=369d4baa84",
      "light": null,
-     "thumb": "assets/beds/tier3_captain-F/thumb.jpg"
+     "thumb": "assets/beds/tier3_captain-F/thumb.jpg?h=dfa8e1355f"
     },
     {
      "id": "tier3_captain-M",
@@ -219,10 +219,10 @@
      "modelName": "מיטת קפטן",
      "look": "M",
      "lookName": "כהה",
-     "layer": "assets/beds/tier3_captain-M/layer.png",
-     "shadow": "assets/beds/tier3_captain-M/shadow.png",
+     "layer": "assets/beds/tier3_captain-M/layer.png?h=13f0a12f74",
+     "shadow": "assets/beds/tier3_captain-M/shadow.png?h=8a5e5eb24a",
      "light": null,
-     "thumb": "assets/beds/tier3_captain-M/thumb.jpg"
+     "thumb": "assets/beds/tier3_captain-M/thumb.jpg?h=cd5c616170"
     },
     {
      "id": "tier3_captain-T",
@@ -238,10 +238,10 @@
      "modelName": "מיטת קפטן",
      "look": "T",
      "lookName": "טרקוטה",
-     "layer": "assets/beds/tier3_captain-T/layer.png",
-     "shadow": "assets/beds/tier3_captain-T/shadow.png",
+     "layer": "assets/beds/tier3_captain-T/layer.png?h=4ea2adbba2",
+     "shadow": "assets/beds/tier3_captain-T/shadow.png?h=828d57ab93",
      "light": null,
-     "thumb": "assets/beds/tier3_captain-T/thumb.jpg"
+     "thumb": "assets/beds/tier3_captain-T/thumb.jpg?h=f2532c5a26"
     },
     {
      "id": "tier3_captain-S",
@@ -257,10 +257,10 @@
      "modelName": "מיטת קפטן",
      "look": "S",
      "lookName": "מרווה",
-     "layer": "assets/beds/tier3_captain-S/layer.png",
-     "shadow": "assets/beds/tier3_captain-S/shadow.png",
+     "layer": "assets/beds/tier3_captain-S/layer.png?h=09892d329e",
+     "shadow": "assets/beds/tier3_captain-S/shadow.png?h=93fce6837b",
      "light": null,
-     "thumb": "assets/beds/tier3_captain-S/thumb.jpg"
+     "thumb": "assets/beds/tier3_captain-S/thumb.jpg?h=580398b998"
     },
     {
      "id": "tier3_captain-G",
@@ -276,10 +276,10 @@
      "modelName": "מיטת קפטן",
      "look": "G",
      "lookName": "גלקסיות",
-     "layer": "assets/beds/tier3_captain-G/layer.png",
-     "shadow": "assets/beds/tier3_captain-G/shadow.png",
+     "layer": "assets/beds/tier3_captain-G/layer.png?h=67ee107505",
+     "shadow": "assets/beds/tier3_captain-G/shadow.png?h=50205b1909",
      "light": null,
-     "thumb": "assets/beds/tier3_captain-G/thumb.jpg"
+     "thumb": "assets/beds/tier3_captain-G/thumb.jpg?h=889e17b2aa"
     },
     {
      "id": "tier3_captain-X",
@@ -295,10 +295,10 @@
      "modelName": "מיטת קפטן",
      "look": "X",
      "lookName": "מפת כוכבים",
-     "layer": "assets/beds/tier3_captain-X/layer.png",
-     "shadow": "assets/beds/tier3_captain-X/shadow.png",
+     "layer": "assets/beds/tier3_captain-X/layer.png?h=f5cc1d4d55",
+     "shadow": "assets/beds/tier3_captain-X/shadow.png?h=61497c359b",
      "light": null,
-     "thumb": "assets/beds/tier3_captain-X/thumb.jpg"
+     "thumb": "assets/beds/tier3_captain-X/thumb.jpg?h=66023f646f"
     },
     {
      "id": "tier3_float-N",
@@ -314,10 +314,10 @@
      "modelName": "מיטה מרחפת",
      "look": "N",
      "lookName": "ניטרלי",
-     "layer": "assets/beds/tier3_float-N/layer.png",
-     "shadow": "assets/beds/tier3_float-N/shadow.png",
-     "light": "assets/beds/tier3_float-N/light.png",
-     "thumb": "assets/beds/tier3_float-N/thumb.jpg"
+     "layer": "assets/beds/tier3_float-N/layer.png?h=4322816383",
+     "shadow": "assets/beds/tier3_float-N/shadow.png?h=f9cc0ab251",
+     "light": "assets/beds/tier3_float-N/light.png?h=d873818e03",
+     "thumb": "assets/beds/tier3_float-N/thumb.jpg?h=50f81b629a"
     },
     {
      "id": "tier3_float-F",
@@ -333,10 +333,10 @@
      "modelName": "מיטה מרחפת",
      "look": "F",
      "lookName": "בהיר",
-     "layer": "assets/beds/tier3_float-F/layer.png",
-     "shadow": "assets/beds/tier3_float-F/shadow.png",
-     "light": "assets/beds/tier3_float-F/light.png",
-     "thumb": "assets/beds/tier3_float-F/thumb.jpg"
+     "layer": "assets/beds/tier3_float-F/layer.png?h=407d7eb18a",
+     "shadow": "assets/beds/tier3_float-F/shadow.png?h=bcf822f8d0",
+     "light": "assets/beds/tier3_float-F/light.png?h=500d3b7a58",
+     "thumb": "assets/beds/tier3_float-F/thumb.jpg?h=39e4032141"
     },
     {
      "id": "tier3_float-M",
@@ -352,10 +352,10 @@
      "modelName": "מיטה מרחפת",
      "look": "M",
      "lookName": "כהה",
-     "layer": "assets/beds/tier3_float-M/layer.png",
-     "shadow": "assets/beds/tier3_float-M/shadow.png",
-     "light": "assets/beds/tier3_float-M/light.png",
-     "thumb": "assets/beds/tier3_float-M/thumb.jpg"
+     "layer": "assets/beds/tier3_float-M/layer.png?h=397cf1af83",
+     "shadow": "assets/beds/tier3_float-M/shadow.png?h=a65f63030c",
+     "light": "assets/beds/tier3_float-M/light.png?h=65a8f79986",
+     "thumb": "assets/beds/tier3_float-M/thumb.jpg?h=7b15eda426"
     },
     {
      "id": "tier3_float-T",
@@ -371,10 +371,10 @@
      "modelName": "מיטה מרחפת",
      "look": "T",
      "lookName": "טרקוטה",
-     "layer": "assets/beds/tier3_float-T/layer.png",
-     "shadow": "assets/beds/tier3_float-T/shadow.png",
-     "light": "assets/beds/tier3_float-T/light.png",
-     "thumb": "assets/beds/tier3_float-T/thumb.jpg"
+     "layer": "assets/beds/tier3_float-T/layer.png?h=70abb401da",
+     "shadow": "assets/beds/tier3_float-T/shadow.png?h=101c02475e",
+     "light": "assets/beds/tier3_float-T/light.png?h=9aa63c0274",
+     "thumb": "assets/beds/tier3_float-T/thumb.jpg?h=33e3606a63"
     },
     {
      "id": "tier3_float-S",
@@ -390,10 +390,10 @@
      "modelName": "מיטה מרחפת",
      "look": "S",
      "lookName": "מרווה",
-     "layer": "assets/beds/tier3_float-S/layer.png",
-     "shadow": "assets/beds/tier3_float-S/shadow.png",
-     "light": "assets/beds/tier3_float-S/light.png",
-     "thumb": "assets/beds/tier3_float-S/thumb.jpg"
+     "layer": "assets/beds/tier3_float-S/layer.png?h=00e13f22be",
+     "shadow": "assets/beds/tier3_float-S/shadow.png?h=096e1aaccc",
+     "light": "assets/beds/tier3_float-S/light.png?h=70020bb573",
+     "thumb": "assets/beds/tier3_float-S/thumb.jpg?h=c26e492197"
     },
     {
      "id": "tier3_float-G",
@@ -409,10 +409,10 @@
      "modelName": "מיטה מרחפת",
      "look": "G",
      "lookName": "גלקסיות",
-     "layer": "assets/beds/tier3_float-G/layer.png",
-     "shadow": "assets/beds/tier3_float-G/shadow.png",
-     "light": "assets/beds/tier3_float-G/light.png",
-     "thumb": "assets/beds/tier3_float-G/thumb.jpg"
+     "layer": "assets/beds/tier3_float-G/layer.png?h=1f397efb5a",
+     "shadow": "assets/beds/tier3_float-G/shadow.png?h=e7a12b9d9c",
+     "light": "assets/beds/tier3_float-G/light.png?h=ae7370b26f",
+     "thumb": "assets/beds/tier3_float-G/thumb.jpg?h=e4cbecbf49"
     },
     {
      "id": "tier3_float-X",
@@ -428,10 +428,10 @@
      "modelName": "מיטה מרחפת",
      "look": "X",
      "lookName": "מפת כוכבים",
-     "layer": "assets/beds/tier3_float-X/layer.png",
-     "shadow": "assets/beds/tier3_float-X/shadow.png",
-     "light": "assets/beds/tier3_float-X/light.png",
-     "thumb": "assets/beds/tier3_float-X/thumb.jpg"
+     "layer": "assets/beds/tier3_float-X/layer.png?h=838c8b397d",
+     "shadow": "assets/beds/tier3_float-X/shadow.png?h=04c9a0be4f",
+     "light": "assets/beds/tier3_float-X/light.png?h=705e5bf175",
+     "thumb": "assets/beds/tier3_float-X/thumb.jpg?h=f23020e011"
     },
     {
      "id": "tier3_float-pod-N",
@@ -447,10 +447,10 @@
      "modelName": "תא שינה מרחף",
      "look": "N",
      "lookName": "ניטרלי",
-     "layer": "assets/beds/tier3_float-pod-N/layer.png",
-     "shadow": "assets/beds/tier3_float-pod-N/shadow.png",
-     "light": "assets/beds/tier3_float-pod-N/light.png",
-     "thumb": "assets/beds/tier3_float-pod-N/thumb.jpg"
+     "layer": "assets/beds/tier3_float-pod-N/layer.png?h=52f3e42d03",
+     "shadow": "assets/beds/tier3_float-pod-N/shadow.png?h=3a8c046b16",
+     "light": "assets/beds/tier3_float-pod-N/light.png?h=9bf50eb851",
+     "thumb": "assets/beds/tier3_float-pod-N/thumb.jpg?h=644d108d83"
     },
     {
      "id": "tier3_float-pod-F",
@@ -466,10 +466,10 @@
      "modelName": "תא שינה מרחף",
      "look": "F",
      "lookName": "בהיר",
-     "layer": "assets/beds/tier3_float-pod-F/layer.png",
-     "shadow": "assets/beds/tier3_float-pod-F/shadow.png",
-     "light": "assets/beds/tier3_float-pod-F/light.png",
-     "thumb": "assets/beds/tier3_float-pod-F/thumb.jpg"
+     "layer": "assets/beds/tier3_float-pod-F/layer.png?h=4286651d88",
+     "shadow": "assets/beds/tier3_float-pod-F/shadow.png?h=e38b20a5ee",
+     "light": "assets/beds/tier3_float-pod-F/light.png?h=3364165e4c",
+     "thumb": "assets/beds/tier3_float-pod-F/thumb.jpg?h=838983058e"
     },
     {
      "id": "tier3_float-pod-M",
@@ -485,10 +485,10 @@
      "modelName": "תא שינה מרחף",
      "look": "M",
      "lookName": "כהה",
-     "layer": "assets/beds/tier3_float-pod-M/layer.png",
-     "shadow": "assets/beds/tier3_float-pod-M/shadow.png",
-     "light": "assets/beds/tier3_float-pod-M/light.png",
-     "thumb": "assets/beds/tier3_float-pod-M/thumb.jpg"
+     "layer": "assets/beds/tier3_float-pod-M/layer.png?h=a58ce2312a",
+     "shadow": "assets/beds/tier3_float-pod-M/shadow.png?h=20287d3bc1",
+     "light": "assets/beds/tier3_float-pod-M/light.png?h=43b2a34eb1",
+     "thumb": "assets/beds/tier3_float-pod-M/thumb.jpg?h=6ff67b9091"
     },
     {
      "id": "tier3_float-pod-T",
@@ -504,10 +504,10 @@
      "modelName": "תא שינה מרחף",
      "look": "T",
      "lookName": "טרקוטה",
-     "layer": "assets/beds/tier3_float-pod-T/layer.png",
-     "shadow": "assets/beds/tier3_float-pod-T/shadow.png",
-     "light": "assets/beds/tier3_float-pod-T/light.png",
-     "thumb": "assets/beds/tier3_float-pod-T/thumb.jpg"
+     "layer": "assets/beds/tier3_float-pod-T/layer.png?h=9be5e8c363",
+     "shadow": "assets/beds/tier3_float-pod-T/shadow.png?h=4adc470335",
+     "light": "assets/beds/tier3_float-pod-T/light.png?h=f7a5d9fb85",
+     "thumb": "assets/beds/tier3_float-pod-T/thumb.jpg?h=f4ce55abbd"
     },
     {
      "id": "tier3_float-pod-S",
@@ -523,10 +523,10 @@
      "modelName": "תא שינה מרחף",
      "look": "S",
      "lookName": "מרווה",
-     "layer": "assets/beds/tier3_float-pod-S/layer.png",
-     "shadow": "assets/beds/tier3_float-pod-S/shadow.png",
-     "light": "assets/beds/tier3_float-pod-S/light.png",
-     "thumb": "assets/beds/tier3_float-pod-S/thumb.jpg"
+     "layer": "assets/beds/tier3_float-pod-S/layer.png?h=f31fd45659",
+     "shadow": "assets/beds/tier3_float-pod-S/shadow.png?h=9c9de1a58d",
+     "light": "assets/beds/tier3_float-pod-S/light.png?h=f49bf3c9b2",
+     "thumb": "assets/beds/tier3_float-pod-S/thumb.jpg?h=e59577a354"
     },
     {
      "id": "tier3_float-pod-G",
@@ -542,10 +542,10 @@
      "modelName": "תא שינה מרחף",
      "look": "G",
      "lookName": "גלקסיות",
-     "layer": "assets/beds/tier3_float-pod-G/layer.png",
-     "shadow": "assets/beds/tier3_float-pod-G/shadow.png",
-     "light": "assets/beds/tier3_float-pod-G/light.png",
-     "thumb": "assets/beds/tier3_float-pod-G/thumb.jpg"
+     "layer": "assets/beds/tier3_float-pod-G/layer.png?h=6623332e1d",
+     "shadow": "assets/beds/tier3_float-pod-G/shadow.png?h=81effa1b53",
+     "light": "assets/beds/tier3_float-pod-G/light.png?h=0300131715",
+     "thumb": "assets/beds/tier3_float-pod-G/thumb.jpg?h=54d11367a7"
     },
     {
      "id": "tier3_float-pod-X",
@@ -561,10 +561,10 @@
      "modelName": "תא שינה מרחף",
      "look": "X",
      "lookName": "מפת כוכבים",
-     "layer": "assets/beds/tier3_float-pod-X/layer.png",
-     "shadow": "assets/beds/tier3_float-pod-X/shadow.png",
-     "light": "assets/beds/tier3_float-pod-X/light.png",
-     "thumb": "assets/beds/tier3_float-pod-X/thumb.jpg"
+     "layer": "assets/beds/tier3_float-pod-X/layer.png?h=cd54f18bf9",
+     "shadow": "assets/beds/tier3_float-pod-X/shadow.png?h=0f8ef897f3",
+     "light": "assets/beds/tier3_float-pod-X/light.png?h=f4b74fb52f",
+     "thumb": "assets/beds/tier3_float-pod-X/thumb.jpg?h=f8c7c1e93b"
     },
     {
      "id": "tier3_shelter-N",
@@ -580,10 +580,10 @@
      "modelName": "מיטת מחסה",
      "look": "N",
      "lookName": "ניטרלי",
-     "layer": "assets/beds/tier3_shelter-N/layer.png",
-     "shadow": "assets/beds/tier3_shelter-N/shadow.png",
-     "light": "assets/beds/tier3_shelter-N/light.png",
-     "thumb": "assets/beds/tier3_shelter-N/thumb.jpg"
+     "layer": "assets/beds/tier3_shelter-N/layer.png?h=542310b749",
+     "shadow": "assets/beds/tier3_shelter-N/shadow.png?h=352eb915a3",
+     "light": "assets/beds/tier3_shelter-N/light.png?h=fb318518d1",
+     "thumb": "assets/beds/tier3_shelter-N/thumb.jpg?h=2b65ad2f17"
     },
     {
      "id": "tier3_shelter-F",
@@ -599,10 +599,10 @@
      "modelName": "מיטת מחסה",
      "look": "F",
      "lookName": "בהיר",
-     "layer": "assets/beds/tier3_shelter-F/layer.png",
-     "shadow": "assets/beds/tier3_shelter-F/shadow.png",
-     "light": "assets/beds/tier3_shelter-F/light.png",
-     "thumb": "assets/beds/tier3_shelter-F/thumb.jpg"
+     "layer": "assets/beds/tier3_shelter-F/layer.png?h=3c343643cf",
+     "shadow": "assets/beds/tier3_shelter-F/shadow.png?h=70a6c38bc9",
+     "light": "assets/beds/tier3_shelter-F/light.png?h=fb943f1270",
+     "thumb": "assets/beds/tier3_shelter-F/thumb.jpg?h=b510b884f6"
     },
     {
      "id": "tier3_shelter-M",
@@ -618,10 +618,10 @@
      "modelName": "מיטת מחסה",
      "look": "M",
      "lookName": "כהה",
-     "layer": "assets/beds/tier3_shelter-M/layer.png",
-     "shadow": "assets/beds/tier3_shelter-M/shadow.png",
-     "light": "assets/beds/tier3_shelter-M/light.png",
-     "thumb": "assets/beds/tier3_shelter-M/thumb.jpg"
+     "layer": "assets/beds/tier3_shelter-M/layer.png?h=164648a689",
+     "shadow": "assets/beds/tier3_shelter-M/shadow.png?h=f0d58df4ec",
+     "light": "assets/beds/tier3_shelter-M/light.png?h=69c29fd351",
+     "thumb": "assets/beds/tier3_shelter-M/thumb.jpg?h=2e82bc02c7"
     },
     {
      "id": "tier3_shelter-T",
@@ -637,10 +637,10 @@
      "modelName": "מיטת מחסה",
      "look": "T",
      "lookName": "טרקוטה",
-     "layer": "assets/beds/tier3_shelter-T/layer.png",
-     "shadow": "assets/beds/tier3_shelter-T/shadow.png",
-     "light": "assets/beds/tier3_shelter-T/light.png",
-     "thumb": "assets/beds/tier3_shelter-T/thumb.jpg"
+     "layer": "assets/beds/tier3_shelter-T/layer.png?h=ee1ea2ec30",
+     "shadow": "assets/beds/tier3_shelter-T/shadow.png?h=2835f9ae1a",
+     "light": "assets/beds/tier3_shelter-T/light.png?h=40e7dfb953",
+     "thumb": "assets/beds/tier3_shelter-T/thumb.jpg?h=6210966eb9"
     },
     {
      "id": "tier3_shelter-S",
@@ -656,10 +656,10 @@
      "modelName": "מיטת מחסה",
      "look": "S",
      "lookName": "מרווה",
-     "layer": "assets/beds/tier3_shelter-S/layer.png",
-     "shadow": "assets/beds/tier3_shelter-S/shadow.png",
-     "light": "assets/beds/tier3_shelter-S/light.png",
-     "thumb": "assets/beds/tier3_shelter-S/thumb.jpg"
+     "layer": "assets/beds/tier3_shelter-S/layer.png?h=378f75a1f8",
+     "shadow": "assets/beds/tier3_shelter-S/shadow.png?h=ff0baa85e0",
+     "light": "assets/beds/tier3_shelter-S/light.png?h=e62774c978",
+     "thumb": "assets/beds/tier3_shelter-S/thumb.jpg?h=1a5a87047d"
     },
     {
      "id": "tier3_shelter-G",
@@ -675,10 +675,10 @@
      "modelName": "מיטת מחסה",
      "look": "G",
      "lookName": "גלקסיות",
-     "layer": "assets/beds/tier3_shelter-G/layer.png",
-     "shadow": "assets/beds/tier3_shelter-G/shadow.png",
-     "light": "assets/beds/tier3_shelter-G/light.png",
-     "thumb": "assets/beds/tier3_shelter-G/thumb.jpg"
+     "layer": "assets/beds/tier3_shelter-G/layer.png?h=c12dcb96ab",
+     "shadow": "assets/beds/tier3_shelter-G/shadow.png?h=873c31cc65",
+     "light": "assets/beds/tier3_shelter-G/light.png?h=f9b2f4865f",
+     "thumb": "assets/beds/tier3_shelter-G/thumb.jpg?h=c1cabcd740"
     },
     {
      "id": "tier3_shelter-X",
@@ -694,10 +694,10 @@
      "modelName": "מיטת מחסה",
      "look": "X",
      "lookName": "מפת כוכבים",
-     "layer": "assets/beds/tier3_shelter-X/layer.png",
-     "shadow": "assets/beds/tier3_shelter-X/shadow.png",
-     "light": "assets/beds/tier3_shelter-X/light.png",
-     "thumb": "assets/beds/tier3_shelter-X/thumb.jpg"
+     "layer": "assets/beds/tier3_shelter-X/layer.png?h=b714e17a07",
+     "shadow": "assets/beds/tier3_shelter-X/shadow.png?h=aa3c743144",
+     "light": "assets/beds/tier3_shelter-X/light.png?h=f8132bae03",
+     "thumb": "assets/beds/tier3_shelter-X/thumb.jpg?h=240b901abb"
     }
    ]
   }
