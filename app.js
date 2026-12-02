@@ -61,8 +61,8 @@
     const parts = await Promise.all(cats().map((c) => loadStyle(c, styleOf(c, current[c.id]))));
     ctx.globalCompositeOperation = "source-over";
     ctx.drawImage(room, 0, 0);
-    for (const p of parts) ctx.drawImage(p.shadow, 0, 0);
-    cats().forEach((c, i) => {
+    const floor = (c) => !!c.floor;
+    const layer = (c, i) => {
       if (c.id === hovered) {
         ctx.save();
         ctx.shadowColor = "rgba(255, 214, 140, 0.95)";
@@ -71,9 +71,23 @@
         ctx.restore();
       }
       ctx.drawImage(parts[i].layer, 0, 0);
+    };
+    // floor pieces (rugs) first: shadow, piece, its own light (so furniture standing on it covers the glow)
+    cats().forEach((c, i) => {
+      if (!floor(c)) return;
+      ctx.drawImage(parts[i].shadow, 0, 0);
+      layer(c, i);
+      if (parts[i].light) {
+        ctx.globalCompositeOperation = "lighter";
+        ctx.drawImage(parts[i].light, 0, 0);
+        ctx.globalCompositeOperation = "source-over";
+      }
     });
+    // then the other shadows, then the other pieces, then their lights
+    cats().forEach((c, i) => { if (!floor(c)) ctx.drawImage(parts[i].shadow, 0, 0); });
+    cats().forEach((c, i) => { if (!floor(c)) layer(c, i); });
     ctx.globalCompositeOperation = "lighter";
-    for (const p of parts) if (p.light) ctx.drawImage(p.light, 0, 0);
+    cats().forEach((c, i) => { if (!floor(c) && parts[i].light) ctx.drawImage(parts[i].light, 0, 0); });
     ctx.globalCompositeOperation = "source-over";
     loading.hidden = true;
     updateCaption();
@@ -131,7 +145,7 @@
       const sec = document.createElement("section");
       sec.className = "group";
       const h = document.createElement("h3");
-      h.innerHTML = `<span>${g.s.modelName}</span> · ${g.s.tierName}`;
+      h.innerHTML = `<span>${g.s.modelName}</span>` + (g.s.tierName ? ` · ${g.s.tierName}` : "");
       sec.appendChild(h);
       const grid = document.createElement("div");
       grid.className = "grid";

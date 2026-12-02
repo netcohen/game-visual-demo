@@ -13,7 +13,8 @@
     },
     "rugs": {
       "name": "שטיח",
-      "order": 0
+      "order": 0,
+      "floor": true
     }
   },
   "tiers": {
@@ -39,7 +40,8 @@
     "desks/b1": "תחנת הולו",
     "desks/a1": "עמדת מהנדס",
     "desks/a2": "עמדת נווט",
-    "desks/a3": "שולחן קפטן"
+    "desks/a3": "שולחן קפטן",
+    "rugs/mat": "מחצלת"
   },
   "looks": {
     "N": "ניטרלי",
@@ -53,5 +55,5 @@
   },
   "_exclude_comment": "Folders kept off the public site, e.g. an outdated final or an open licence question.",
   "exclude": [],
-  "_categories_comment": "order = draw order, low first; rugs go under everything. Folder names must match dev-assets (rugs/ assumed for the rug, check when it lands)."
+  "_categories_comment": "order = draw order, low first. floor: true = drawn with its own shadow under every other piece's shadow (rugs)."
 }

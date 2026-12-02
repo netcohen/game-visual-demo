@@ -4,9 +4,37 @@
  "height": 864,
  "categories": [
   {
+   "id": "rugs",
+   "name": "שטיח",
+   "default": "mat-N",
+   "floor": true,
+   "styles": [
+    {
+     "id": "mat-N",
+     "bbox": [
+      584,
+      685,
+      1115,
+      859
+     ],
+     "tier": "mat",
+     "tierName": null,
+     "model": "mat",
+     "modelName": "מחצלת",
+     "look": "N",
+     "lookName": "ניטרלי",
+     "layer": "assets/rugs/mat-N/layer.png?h=891f822af4",
+     "shadow": "assets/rugs/mat-N/shadow.png?h=a20a3e22f6",
+     "light": null,
+     "thumb": "assets/rugs/mat-N/thumb.jpg?h=e2bc3e5809"
+    }
+   ]
+  },
+  {
    "id": "desks",
    "name": "שולחן עבודה",
    "default": "basic",
+   "floor": false,
    "styles": [
     {
      "id": "basic",
@@ -489,6 +517,7 @@
    "id": "beds",
    "name": "מיטה",
    "default": "basic",
+   "floor": false,
    "styles": [
     {
      "id": "basic",

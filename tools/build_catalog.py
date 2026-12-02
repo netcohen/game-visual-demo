@@ -84,7 +84,7 @@ def main(src: Path):
         styles = []
         for d in sorted(p for p in cdir.rglob("*") if p.is_dir()):
             rel = d.relative_to(cdir)
-            if SKIP_DIRS & set(rel.parts) or f"{cat}/{rel}" in names.get("exclude", []):
+            if SKIP_DIRS & set(rel.parts) or any(x.startswith("_") for x in rel.parts) or f"{cat}/{rel}" in names.get("exclude", []):
                 continue
             layer_f = find(d, "layer.png", "bed-layer.png")
             shadow_f = find(d, "shadow.png", "bed-shadow.png")
@@ -118,7 +118,7 @@ def main(src: Path):
                 "id": sid,
                 "bbox": list(bb),
                 "tier": tier,
-                "tierName": names["tiers"].get(tier, tier),
+                "tierName": names["tiers"].get(tier, None if tier == model else tier),
                 "model": model,
                 "modelName": names["models"].get(f"{cat}/{model}", model),
                 "look": look,
@@ -137,7 +137,7 @@ def main(src: Path):
         default = meta.get("default")
         if default not in {s["id"] for s in styles}:
             default = styles[0]["id"]
-        cats.append({"id": cat, "name": meta["name"], "default": default, "styles": styles})
+        cats.append({"id": cat, "name": meta["name"], "default": default, "floor": bool(meta.get("floor")), "styles": styles})
 
     room_h = hashlib.sha1((ASSETS / "room.png").read_bytes()).hexdigest()[:10]
     catalog = {"room": f"assets/room.png?h={room_h}", "width": W, "height": H, "categories": cats}
