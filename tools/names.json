@@ -1,63 +1,64 @@
 {
-  "_comment": "Hebrew labels for the gallery. Add a model or a look here when a new one lands on dev-assets; anything missing falls back to its folder name.",
-  "categories": {
-    "beds": {
-      "name": "מיטה",
-      "order": 2,
-      "default": "basic"
-    },
-    "desks": {
-      "name": "שולחן עבודה",
-      "order": 1,
-      "default": "basic"
-    },
-    "rugs": {
-      "name": "שטיח",
-      "order": 0,
-      "floor": true,
-      "default": "mat-N"
-    }
+ "_comment": "Hebrew labels for the gallery. Add a model or a look here when a new one lands on dev-assets; anything missing falls back to its folder name.",
+ "categories": {
+  "beds": {
+   "name": "מיטה",
+   "order": 2,
+   "default": "basic"
   },
-  "tiers": {
-    "basic": "בסיסי",
-    "tier2": "רמה 2",
-    "tier3": "רמה 3",
-    "premium": "פרימיום",
-    "a1": "A1",
-    "a2": "A2",
-    "a3": "A3",
-    "b1": "B1",
-    "b2": "B2"
+  "desks": {
+   "name": "שולחן עבודה",
+   "order": 1,
+   "default": "basic"
   },
-  "models": {
-    "beds/basic": "מיטה תלויה",
-    "beds/box": "מיטת ארגז",
-    "beds/bunk": "דרגש קצינים",
-    "beds/captain": "מיטת קפטן",
-    "beds/float": "מיטה מרחפת",
-    "beds/float-pod": "תא שינה מרחף",
-    "beds/shelter": "מיטת מחסה",
-    "desks/basic": "שולחן מתקפל ומחשב",
-    "desks/b1": "תחנת הולו",
-    "desks/a1": "עמדת מהנדס",
-    "desks/a2": "עמדת נווט",
-    "desks/a3": "שולחן קפטן",
-    "rugs/mat": "מחצלת גומי",
-    "rugs/braid": "שטיח קלוע",
-    "rugs/felt": "שטיח לבד",
-    "rugs/oriental": "שטיח מזרחי"
-  },
-  "looks": {
-    "N": "ניטרלי",
-    "F": "בהיר",
-    "M": "כהה",
-    "T": "טרקוטה",
-    "S": "מרווה",
-    "G": "גלקסיות",
-    "X": "מפת כוכבים",
-    "K": "שיש"
-  },
-  "_exclude_comment": "Folders kept off the public site, e.g. an outdated final or an open licence question.",
-  "exclude": [],
-  "_categories_comment": "order = draw order, low first. floor: true = drawn with its own shadow under every other piece's shadow (rugs)."
+  "rugs": {
+   "name": "שטיח",
+   "order": 0,
+   "floor": true,
+   "default": "mat-N"
+  }
+ },
+ "tiers": {
+  "basic": "בסיסי",
+  "tier2": "רמה 2",
+  "tier3": "רמה 3",
+  "premium": "פרימיום",
+  "a1": "A1",
+  "a2": "A2",
+  "a3": "A3",
+  "b1": "B1",
+  "b2": "B2"
+ },
+ "models": {
+  "beds/basic": "מיטה תלויה",
+  "beds/box": "מיטת ארגז",
+  "beds/bunk": "דרגש קצינים",
+  "beds/captain": "מיטת קפטן",
+  "beds/float": "מיטה מרחפת",
+  "beds/float-pod": "תא שינה מרחף",
+  "beds/shelter": "מיטת מחסה",
+  "desks/basic": "שולחן מתקפל ומחשב",
+  "desks/b1": "תחנת הולו",
+  "desks/a1": "עמדת מהנדס",
+  "desks/a2": "עמדת נווט",
+  "desks/a3": "שולחן קפטן",
+  "rugs/mat": "מחצלת גומי",
+  "rugs/braid": "שטיח קלוע",
+  "rugs/felt": "שטיח לבד",
+  "rugs/oriental": "שטיח מזרחי",
+  "rugs/glow": "שטיח זוהר"
+ },
+ "looks": {
+  "N": "ניטרלי",
+  "F": "בהיר",
+  "M": "כהה",
+  "T": "טרקוטה",
+  "S": "מרווה",
+  "G": "גלקסיות",
+  "X": "מפת כוכבים",
+  "K": "שיש"
+ },
+ "_exclude_comment": "Folders kept off the public site, e.g. an outdated final or an open licence question.",
+ "exclude": [],
+ "_categories_comment": "order = draw order, low first. floor: true = drawn with its own shadow under every other piece's shadow (rugs)."
 }

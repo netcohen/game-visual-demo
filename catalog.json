@@ -200,6 +200,139 @@
      "thumb": "assets/rugs/felt-S/thumb.jpg?h=70f485e92a"
     },
     {
+     "id": "glow-N",
+     "bbox": [
+      584,
+      686,
+      1114,
+      859
+     ],
+     "tier": "glow",
+     "tierName": null,
+     "model": "glow",
+     "modelName": "שטיח זוהר",
+     "look": "N",
+     "lookName": "ניטרלי",
+     "layer": "assets/rugs/glow-N/layer.png?h=e286cd2b20",
+     "shadow": "assets/rugs/glow-N/shadow.png?h=b6c2766640",
+     "light": "assets/rugs/glow-N/light.png?h=05111e21f3",
+     "thumb": "assets/rugs/glow-N/thumb.jpg?h=b605791069"
+    },
+    {
+     "id": "glow-F",
+     "bbox": [
+      584,
+      685,
+      1114,
+      859
+     ],
+     "tier": "glow",
+     "tierName": null,
+     "model": "glow",
+     "modelName": "שטיח זוהר",
+     "look": "F",
+     "lookName": "בהיר",
+     "layer": "assets/rugs/glow-F/layer.png?h=2dcaabc972",
+     "shadow": "assets/rugs/glow-F/shadow.png?h=2ba8e18ea9",
+     "light": "assets/rugs/glow-F/light.png?h=165cfdf257",
+     "thumb": "assets/rugs/glow-F/thumb.jpg?h=8ae87c08c1"
+    },
+    {
+     "id": "glow-M",
+     "bbox": [
+      584,
+      686,
+      1114,
+      859
+     ],
+     "tier": "glow",
+     "tierName": null,
+     "model": "glow",
+     "modelName": "שטיח זוהר",
+     "look": "M",
+     "lookName": "כהה",
+     "layer": "assets/rugs/glow-M/layer.png?h=265a52c099",
+     "shadow": "assets/rugs/glow-M/shadow.png?h=1c3d7a581d",
+     "light": "assets/rugs/glow-M/light.png?h=5962d50c33",
+     "thumb": "assets/rugs/glow-M/thumb.jpg?h=c61e8867fa"
+    },
+    {
+     "id": "glow-T",
+     "bbox": [
+      584,
+      686,
+      1114,
+      859
+     ],
+     "tier": "glow",
+     "tierName": null,
+     "model": "glow",
+     "modelName": "שטיח זוהר",
+     "look": "T",
+     "lookName": "טרקוטה",
+     "layer": "assets/rugs/glow-T/layer.png?h=5147f282b1",
+     "shadow": "assets/rugs/glow-T/shadow.png?h=cba32f4ce7",
+     "light": "assets/rugs/glow-T/light.png?h=837cee4839",
+     "thumb": "assets/rugs/glow-T/thumb.jpg?h=1feeba35b1"
+    },
+    {
+     "id": "glow-S",
+     "bbox": [
+      584,
+      686,
+      1114,
+      859
+     ],
+     "tier": "glow",
+     "tierName": null,
+     "model": "glow",
+     "modelName": "שטיח זוהר",
+     "look": "S",
+     "lookName": "מרווה",
+     "layer": "assets/rugs/glow-S/layer.png?h=b5af7fd272",
+     "shadow": "assets/rugs/glow-S/shadow.png?h=851638b965",
+     "light": "assets/rugs/glow-S/light.png?h=f825c4417c",
+     "thumb": "assets/rugs/glow-S/thumb.jpg?h=8d8d0bbd02"
+    },
+    {
+     "id": "glow-G",
+     "bbox": [
+      584,
+      686,
+      1114,
+      859
+     ],
+     "tier": "glow",
+     "tierName": null,
+     "model": "glow",
+     "modelName": "שטיח זוהר",
+     "look": "G",
+     "lookName": "גלקסיות",
+     "layer": "assets/rugs/glow-G/layer.png?h=e286cd2b20",
+     "shadow": "assets/rugs/glow-G/shadow.png?h=b6c2766640",
+     "light": "assets/rugs/glow-G/light.png?h=5808ce7c88",
+     "thumb": "assets/rugs/glow-G/thumb.jpg?h=78101b0ddc"
+    },
+    {
+     "id": "glow-X",
+     "bbox": [
+      584,
+      686,
+      1114,
+      859
+     ],
+     "tier": "glow",
+     "tierName": null,
+     "model": "glow",
+     "modelName": "שטיח זוהר",
+     "look": "X",
+     "lookName": "מפת כוכבים",
+     "layer": "assets/rugs/glow-X/layer.png?h=e286cd2b20",
+     "shadow": "assets/rugs/glow-X/shadow.png?h=a86629166e",
+     "light": "assets/rugs/glow-X/light.png?h=3b00c8a0ae",
+     "thumb": "assets/rugs/glow-X/thumb.jpg?h=988c6df0a4"
+    },
+    {
      "id": "mat-N",
      "bbox": [
       584,
