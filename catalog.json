@@ -26,6 +26,25 @@
      "shadow": "assets/desks/basic/shadow.png?h=4f78259965",
      "light": "assets/desks/basic/light.png?h=19b92be733",
      "thumb": "assets/desks/basic/thumb.jpg?h=1573ab511a"
+    },
+    {
+     "id": "b1-N",
+     "bbox": [
+      561,
+      453,
+      843,
+      698
+     ],
+     "tier": "b1",
+     "tierName": "B1",
+     "model": "b1",
+     "modelName": "שולחן קפטן",
+     "look": "N",
+     "lookName": "ניטרלי",
+     "layer": "assets/desks/b1-N/layer.png?h=78125b7698",
+     "shadow": "assets/desks/b1-N/shadow.png?h=552d30b685",
+     "light": "assets/desks/b1-N/light.png?h=c05cd02f1d",
+     "thumb": "assets/desks/b1-N/thumb.jpg?h=39500189ed"
     }
    ]
   },
