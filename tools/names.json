@@ -1,0 +1,42 @@
+{
+  "_comment": "Hebrew labels for the gallery. Add a model or a look here when a new one lands on dev-assets; anything missing falls back to its folder name.",
+  "categories": {
+    "beds": {
+      "name": "מיטה",
+      "order": 2,
+      "default": "basic"
+    },
+    "desks": {
+      "name": "שולחן עבודה",
+      "order": 1,
+      "default": "basic"
+    }
+  },
+  "tiers": {
+    "basic": "בסיסי",
+    "tier2": "רמה 2",
+    "tier3": "רמה 3",
+    "premium": "פרימיום"
+  },
+  "models": {
+    "beds/basic": "מיטה תלויה",
+    "beds/box": "מיטת ארגז",
+    "beds/bunk": "דרגש קצינים",
+    "beds/captain": "מיטת קפטן",
+    "beds/float": "מיטה מרחפת",
+    "beds/float-pod": "תא שינה מרחף",
+    "beds/shelter": "מיטת מחסה",
+    "desks/basic": "שולחן מתקפל ומחשב"
+  },
+  "looks": {
+    "N": "ניטרלי",
+    "F": "בהיר",
+    "M": "כהה",
+    "T": "טרקוטה",
+    "S": "מרווה",
+    "G": "גלקסיות",
+    "X": "מפת כוכבים"
+  },
+  "_exclude_comment": "Folders kept off the public site, e.g. while a licence question is open. (beds/basic, Gemini base: cleared for display by Shai 2.12.)",
+  "exclude": []
+}

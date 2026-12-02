@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<title>חדר השחקן · תצוגת גרפיקה</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>חדר השחקן</h1>
+  <p class="hint">לחצו על רהיט כדי לראות את שאר הסגנונות שלו</p>
+</header>
+
+<main>
+  <div id="stage">
+    <canvas id="room" width="1536" height="864" aria-label="חדר השחקן עם הריהוט"></canvas>
+    <div id="loading">טוען…</div>
+  </div>
+  <p id="caption"></p>
+</main>
+
+<div id="menu" hidden>
+  <div class="menu-head">
+    <h2 id="menu-title"></h2>
+    <button id="menu-close" type="button" aria-label="סגירה">×</button>
+  </div>
+  <div id="menu-body"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
