@@ -132,7 +132,7 @@
   function openMenu(catId, evt) {
     const c = cats().find((x) => x.id === catId);
     menuCat = catId;
-    menuTitle.textContent = `${c.name}: ${c.styles.length} סגנונות`;
+    menuTitle.textContent = `${c.name}: ` + (c.styles.length === 1 ? "סגנון אחד" : `${c.styles.length} סגנונות`);
     menuBody.innerHTML = "";
     const groups = [];
     for (const s of c.styles) {
