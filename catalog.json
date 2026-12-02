@@ -1036,10 +1036,10 @@
      "modelName": "מיטת מחסה",
      "look": "N",
      "lookName": "ניטרלי",
-     "layer": "assets/beds/tier3_shelter-N/layer.png?h=acc38b1bde",
+     "layer": "assets/beds/tier3_shelter-N/layer.png?h=6b9a57cc6c",
      "shadow": "assets/beds/tier3_shelter-N/shadow.png?h=bb9227778a",
-     "light": "assets/beds/tier3_shelter-N/light.png?h=be99fc2cbe",
-     "thumb": "assets/beds/tier3_shelter-N/thumb.jpg?h=61739894eb"
+     "light": "assets/beds/tier3_shelter-N/light.png?h=fd4024237c",
+     "thumb": "assets/beds/tier3_shelter-N/thumb.jpg?h=0cc8cd0443"
     },
     {
      "id": "tier3_shelter-F",
@@ -1055,10 +1055,10 @@
      "modelName": "מיטת מחסה",
      "look": "F",
      "lookName": "בהיר",
-     "layer": "assets/beds/tier3_shelter-F/layer.png?h=8566ceced8",
+     "layer": "assets/beds/tier3_shelter-F/layer.png?h=9323e5e768",
      "shadow": "assets/beds/tier3_shelter-F/shadow.png?h=decafda479",
-     "light": "assets/beds/tier3_shelter-F/light.png?h=e107b23699",
-     "thumb": "assets/beds/tier3_shelter-F/thumb.jpg?h=5ea42c88ed"
+     "light": "assets/beds/tier3_shelter-F/light.png?h=0e7df4a7cb",
+     "thumb": "assets/beds/tier3_shelter-F/thumb.jpg?h=c62a2e2f42"
     },
     {
      "id": "tier3_shelter-M",
@@ -1074,10 +1074,10 @@
      "modelName": "מיטת מחסה",
      "look": "M",
      "lookName": "כהה",
-     "layer": "assets/beds/tier3_shelter-M/layer.png?h=843ae0fd36",
+     "layer": "assets/beds/tier3_shelter-M/layer.png?h=f43e06277a",
      "shadow": "assets/beds/tier3_shelter-M/shadow.png?h=c8fb0461ce",
-     "light": "assets/beds/tier3_shelter-M/light.png?h=85fe2e0752",
-     "thumb": "assets/beds/tier3_shelter-M/thumb.jpg?h=fb756e8ade"
+     "light": "assets/beds/tier3_shelter-M/light.png?h=f295744604",
+     "thumb": "assets/beds/tier3_shelter-M/thumb.jpg?h=3ebeaeb3ff"
     },
     {
      "id": "tier3_shelter-T",
@@ -1093,10 +1093,10 @@
      "modelName": "מיטת מחסה",
      "look": "T",
      "lookName": "טרקוטה",
-     "layer": "assets/beds/tier3_shelter-T/layer.png?h=8131b999a1",
+     "layer": "assets/beds/tier3_shelter-T/layer.png?h=6f3faaf25c",
      "shadow": "assets/beds/tier3_shelter-T/shadow.png?h=e00bc2d223",
-     "light": "assets/beds/tier3_shelter-T/light.png?h=f85a4016f4",
-     "thumb": "assets/beds/tier3_shelter-T/thumb.jpg?h=6aa3e3b270"
+     "light": "assets/beds/tier3_shelter-T/light.png?h=ca6218cc6f",
+     "thumb": "assets/beds/tier3_shelter-T/thumb.jpg?h=a6985e80df"
     },
     {
      "id": "tier3_shelter-S",
@@ -1112,10 +1112,10 @@
      "modelName": "מיטת מחסה",
      "look": "S",
      "lookName": "מרווה",
-     "layer": "assets/beds/tier3_shelter-S/layer.png?h=9c434de29a",
+     "layer": "assets/beds/tier3_shelter-S/layer.png?h=7b2c57d83d",
      "shadow": "assets/beds/tier3_shelter-S/shadow.png?h=9cfae05071",
-     "light": "assets/beds/tier3_shelter-S/light.png?h=1347336b9a",
-     "thumb": "assets/beds/tier3_shelter-S/thumb.jpg?h=7a73ec4ff6"
+     "light": "assets/beds/tier3_shelter-S/light.png?h=45af617068",
+     "thumb": "assets/beds/tier3_shelter-S/thumb.jpg?h=3d3632b71d"
     },
     {
      "id": "tier3_shelter-G",
@@ -1131,10 +1131,10 @@
      "modelName": "מיטת מחסה",
      "look": "G",
      "lookName": "גלקסיות",
-     "layer": "assets/beds/tier3_shelter-G/layer.png?h=4183e2b5b4",
+     "layer": "assets/beds/tier3_shelter-G/layer.png?h=45bae89c2f",
      "shadow": "assets/beds/tier3_shelter-G/shadow.png?h=151a695476",
-     "light": "assets/beds/tier3_shelter-G/light.png?h=12628c248f",
-     "thumb": "assets/beds/tier3_shelter-G/thumb.jpg?h=16f368a673"
+     "light": "assets/beds/tier3_shelter-G/light.png?h=437b836e85",
+     "thumb": "assets/beds/tier3_shelter-G/thumb.jpg?h=028678213c"
     },
     {
      "id": "tier3_shelter-X",
@@ -1150,10 +1150,10 @@
      "modelName": "מיטת מחסה",
      "look": "X",
      "lookName": "מפת כוכבים",
-     "layer": "assets/beds/tier3_shelter-X/layer.png?h=41faa15ff1",
+     "layer": "assets/beds/tier3_shelter-X/layer.png?h=1d7b51da81",
      "shadow": "assets/beds/tier3_shelter-X/shadow.png?h=1e3aa8557e",
-     "light": "assets/beds/tier3_shelter-X/light.png?h=7cd11a87b6",
-     "thumb": "assets/beds/tier3_shelter-X/thumb.jpg?h=dd959b2aaa"
+     "light": "assets/beds/tier3_shelter-X/light.png?h=6ea9020e6c",
+     "thumb": "assets/beds/tier3_shelter-X/thumb.jpg?h=13f26b72e9"
     }
    ]
   }
