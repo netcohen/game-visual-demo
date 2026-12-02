@@ -14,7 +14,8 @@
     "rugs": {
       "name": "שטיח",
       "order": 0,
-      "floor": true
+      "floor": true,
+      "default": "mat-N"
     }
   },
   "tiers": {
@@ -41,7 +42,10 @@
     "desks/a1": "עמדת מהנדס",
     "desks/a2": "עמדת נווט",
     "desks/a3": "שולחן קפטן",
-    "rugs/mat": "מחצלת"
+    "rugs/mat": "מחצלת גומי",
+    "rugs/braid": "שטיח קלוע",
+    "rugs/felt": "שטיח לבד",
+    "rugs/oriental": "שטיח מזרחי"
   },
   "looks": {
     "N": "ניטרלי",

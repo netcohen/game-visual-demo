@@ -59,7 +59,11 @@ def thumb(room, shadow, layer, light, out: Path):
     cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
     w = max(x1 - x0, (y1 - y0) * THUMB_W / THUMB_H) * 1.15
     h = w * THUMB_H / THUMB_W
-    box = [int(cx - w / 2), int(cy - h / 2), int(cx + w / 2), int(cy + h / 2)]
+    W, H = room.size
+    w, h = min(w, W), min(h, H)
+    x0 = min(max(cx - w / 2, 0), W - w)  # keep the crop inside the canvas (rugs sit at the bottom edge)
+    y0 = min(max(cy - h / 2, 0), H - h)
+    box = [int(x0), int(y0), int(x0 + w), int(y0 + h)]
     img = compose(room, shadow, layer, light).crop(box)
     img = img.resize((THUMB_W, THUMB_H), Image.LANCZOS)
     out.parent.mkdir(parents=True, exist_ok=True)

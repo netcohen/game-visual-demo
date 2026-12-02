@@ -10,6 +10,196 @@
    "floor": true,
    "styles": [
     {
+     "id": "braid-N",
+     "bbox": [
+      591,
+      692,
+      1051,
+      839
+     ],
+     "tier": "braid",
+     "tierName": null,
+     "model": "braid",
+     "modelName": "שטיח קלוע",
+     "look": "N",
+     "lookName": "ניטרלי",
+     "layer": "assets/rugs/braid-N/layer.png?h=1bca806356",
+     "shadow": "assets/rugs/braid-N/shadow.png?h=18af569af2",
+     "light": null,
+     "thumb": "assets/rugs/braid-N/thumb.jpg?h=8427d28bf6"
+    },
+    {
+     "id": "braid-F",
+     "bbox": [
+      591,
+      691,
+      1051,
+      839
+     ],
+     "tier": "braid",
+     "tierName": null,
+     "model": "braid",
+     "modelName": "שטיח קלוע",
+     "look": "F",
+     "lookName": "בהיר",
+     "layer": "assets/rugs/braid-F/layer.png?h=eedc90ab16",
+     "shadow": "assets/rugs/braid-F/shadow.png?h=d427c3b141",
+     "light": null,
+     "thumb": "assets/rugs/braid-F/thumb.jpg?h=06ec6415d1"
+    },
+    {
+     "id": "braid-M",
+     "bbox": [
+      591,
+      692,
+      1051,
+      840
+     ],
+     "tier": "braid",
+     "tierName": null,
+     "model": "braid",
+     "modelName": "שטיח קלוע",
+     "look": "M",
+     "lookName": "כהה",
+     "layer": "assets/rugs/braid-M/layer.png?h=c8d5f41381",
+     "shadow": "assets/rugs/braid-M/shadow.png?h=20c1df8906",
+     "light": null,
+     "thumb": "assets/rugs/braid-M/thumb.jpg?h=122c38e7f1"
+    },
+    {
+     "id": "braid-T",
+     "bbox": [
+      591,
+      691,
+      1051,
+      839
+     ],
+     "tier": "braid",
+     "tierName": null,
+     "model": "braid",
+     "modelName": "שטיח קלוע",
+     "look": "T",
+     "lookName": "טרקוטה",
+     "layer": "assets/rugs/braid-T/layer.png?h=c621995ff2",
+     "shadow": "assets/rugs/braid-T/shadow.png?h=146e1cc831",
+     "light": null,
+     "thumb": "assets/rugs/braid-T/thumb.jpg?h=f4c3a4ac2b"
+    },
+    {
+     "id": "braid-S",
+     "bbox": [
+      591,
+      691,
+      1051,
+      840
+     ],
+     "tier": "braid",
+     "tierName": null,
+     "model": "braid",
+     "modelName": "שטיח קלוע",
+     "look": "S",
+     "lookName": "מרווה",
+     "layer": "assets/rugs/braid-S/layer.png?h=6f166dc3dc",
+     "shadow": "assets/rugs/braid-S/shadow.png?h=c81946cd4a",
+     "light": null,
+     "thumb": "assets/rugs/braid-S/thumb.jpg?h=f89b13a8e0"
+    },
+    {
+     "id": "felt-N",
+     "bbox": [
+      584,
+      686,
+      1115,
+      859
+     ],
+     "tier": "felt",
+     "tierName": null,
+     "model": "felt",
+     "modelName": "שטיח לבד",
+     "look": "N",
+     "lookName": "ניטרלי",
+     "layer": "assets/rugs/felt-N/layer.png?h=9803236350",
+     "shadow": "assets/rugs/felt-N/shadow.png?h=b68ff0d94d",
+     "light": null,
+     "thumb": "assets/rugs/felt-N/thumb.jpg?h=62a3e0bdf1"
+    },
+    {
+     "id": "felt-F",
+     "bbox": [
+      584,
+      686,
+      1115,
+      859
+     ],
+     "tier": "felt",
+     "tierName": null,
+     "model": "felt",
+     "modelName": "שטיח לבד",
+     "look": "F",
+     "lookName": "בהיר",
+     "layer": "assets/rugs/felt-F/layer.png?h=17c110c7ed",
+     "shadow": "assets/rugs/felt-F/shadow.png?h=ae38b764b8",
+     "light": null,
+     "thumb": "assets/rugs/felt-F/thumb.jpg?h=b6a3be2e7a"
+    },
+    {
+     "id": "felt-M",
+     "bbox": [
+      584,
+      686,
+      1115,
+      859
+     ],
+     "tier": "felt",
+     "tierName": null,
+     "model": "felt",
+     "modelName": "שטיח לבד",
+     "look": "M",
+     "lookName": "כהה",
+     "layer": "assets/rugs/felt-M/layer.png?h=f93b57b7ab",
+     "shadow": "assets/rugs/felt-M/shadow.png?h=44a76f4f2e",
+     "light": null,
+     "thumb": "assets/rugs/felt-M/thumb.jpg?h=229f8ce1c2"
+    },
+    {
+     "id": "felt-T",
+     "bbox": [
+      584,
+      686,
+      1115,
+      859
+     ],
+     "tier": "felt",
+     "tierName": null,
+     "model": "felt",
+     "modelName": "שטיח לבד",
+     "look": "T",
+     "lookName": "טרקוטה",
+     "layer": "assets/rugs/felt-T/layer.png?h=41cfcde2b5",
+     "shadow": "assets/rugs/felt-T/shadow.png?h=0205824d75",
+     "light": null,
+     "thumb": "assets/rugs/felt-T/thumb.jpg?h=48053aec3c"
+    },
+    {
+     "id": "felt-S",
+     "bbox": [
+      584,
+      686,
+      1115,
+      859
+     ],
+     "tier": "felt",
+     "tierName": null,
+     "model": "felt",
+     "modelName": "שטיח לבד",
+     "look": "S",
+     "lookName": "מרווה",
+     "layer": "assets/rugs/felt-S/layer.png?h=abb9a6b120",
+     "shadow": "assets/rugs/felt-S/shadow.png?h=5582357255",
+     "light": null,
+     "thumb": "assets/rugs/felt-S/thumb.jpg?h=70f485e92a"
+    },
+    {
      "id": "mat-N",
      "bbox": [
       584,
@@ -20,13 +210,184 @@
      "tier": "mat",
      "tierName": null,
      "model": "mat",
-     "modelName": "מחצלת",
+     "modelName": "מחצלת גומי",
      "look": "N",
      "lookName": "ניטרלי",
      "layer": "assets/rugs/mat-N/layer.png?h=891f822af4",
      "shadow": "assets/rugs/mat-N/shadow.png?h=a20a3e22f6",
      "light": null,
-     "thumb": "assets/rugs/mat-N/thumb.jpg?h=e2bc3e5809"
+     "thumb": "assets/rugs/mat-N/thumb.jpg?h=7c6788feaa"
+    },
+    {
+     "id": "mat-F",
+     "bbox": [
+      584,
+      685,
+      1115,
+      859
+     ],
+     "tier": "mat",
+     "tierName": null,
+     "model": "mat",
+     "modelName": "מחצלת גומי",
+     "look": "F",
+     "lookName": "בהיר",
+     "layer": "assets/rugs/mat-F/layer.png?h=4838a0ea66",
+     "shadow": "assets/rugs/mat-F/shadow.png?h=62e2e78994",
+     "light": null,
+     "thumb": "assets/rugs/mat-F/thumb.jpg?h=c51ef98a2e"
+    },
+    {
+     "id": "mat-M",
+     "bbox": [
+      584,
+      685,
+      1115,
+      859
+     ],
+     "tier": "mat",
+     "tierName": null,
+     "model": "mat",
+     "modelName": "מחצלת גומי",
+     "look": "M",
+     "lookName": "כהה",
+     "layer": "assets/rugs/mat-M/layer.png?h=6bc933aa9a",
+     "shadow": "assets/rugs/mat-M/shadow.png?h=2c0e5c906f",
+     "light": null,
+     "thumb": "assets/rugs/mat-M/thumb.jpg?h=ca7955180e"
+    },
+    {
+     "id": "mat-T",
+     "bbox": [
+      584,
+      685,
+      1115,
+      859
+     ],
+     "tier": "mat",
+     "tierName": null,
+     "model": "mat",
+     "modelName": "מחצלת גומי",
+     "look": "T",
+     "lookName": "טרקוטה",
+     "layer": "assets/rugs/mat-T/layer.png?h=8a82faed39",
+     "shadow": "assets/rugs/mat-T/shadow.png?h=7a196043db",
+     "light": null,
+     "thumb": "assets/rugs/mat-T/thumb.jpg?h=00764f744d"
+    },
+    {
+     "id": "mat-S",
+     "bbox": [
+      584,
+      685,
+      1115,
+      859
+     ],
+     "tier": "mat",
+     "tierName": null,
+     "model": "mat",
+     "modelName": "מחצלת גומי",
+     "look": "S",
+     "lookName": "מרווה",
+     "layer": "assets/rugs/mat-S/layer.png?h=fcfb58932e",
+     "shadow": "assets/rugs/mat-S/shadow.png?h=73d3fddf54",
+     "light": null,
+     "thumb": "assets/rugs/mat-S/thumb.jpg?h=bdee7b15e2"
+    },
+    {
+     "id": "oriental-N",
+     "bbox": [
+      568,
+      685,
+      1124,
+      859
+     ],
+     "tier": "oriental",
+     "tierName": null,
+     "model": "oriental",
+     "modelName": "שטיח מזרחי",
+     "look": "N",
+     "lookName": "ניטרלי",
+     "layer": "assets/rugs/oriental-N/layer.png?h=1c7ca4a439",
+     "shadow": "assets/rugs/oriental-N/shadow.png?h=8b64b9e862",
+     "light": null,
+     "thumb": "assets/rugs/oriental-N/thumb.jpg?h=c2b38e95ce"
+    },
+    {
+     "id": "oriental-F",
+     "bbox": [
+      568,
+      685,
+      1124,
+      859
+     ],
+     "tier": "oriental",
+     "tierName": null,
+     "model": "oriental",
+     "modelName": "שטיח מזרחי",
+     "look": "F",
+     "lookName": "בהיר",
+     "layer": "assets/rugs/oriental-F/layer.png?h=8ca9ba5368",
+     "shadow": "assets/rugs/oriental-F/shadow.png?h=3c0cf22aab",
+     "light": null,
+     "thumb": "assets/rugs/oriental-F/thumb.jpg?h=360d7e4b39"
+    },
+    {
+     "id": "oriental-M",
+     "bbox": [
+      568,
+      685,
+      1124,
+      859
+     ],
+     "tier": "oriental",
+     "tierName": null,
+     "model": "oriental",
+     "modelName": "שטיח מזרחי",
+     "look": "M",
+     "lookName": "כהה",
+     "layer": "assets/rugs/oriental-M/layer.png?h=82b6b8feed",
+     "shadow": "assets/rugs/oriental-M/shadow.png?h=a19aef6990",
+     "light": null,
+     "thumb": "assets/rugs/oriental-M/thumb.jpg?h=d5c62c20bb"
+    },
+    {
+     "id": "oriental-T",
+     "bbox": [
+      568,
+      685,
+      1124,
+      859
+     ],
+     "tier": "oriental",
+     "tierName": null,
+     "model": "oriental",
+     "modelName": "שטיח מזרחי",
+     "look": "T",
+     "lookName": "טרקוטה",
+     "layer": "assets/rugs/oriental-T/layer.png?h=4a7ca12ea9",
+     "shadow": "assets/rugs/oriental-T/shadow.png?h=1f3f3e1870",
+     "light": null,
+     "thumb": "assets/rugs/oriental-T/thumb.jpg?h=b81b201dd2"
+    },
+    {
+     "id": "oriental-S",
+     "bbox": [
+      568,
+      685,
+      1124,
+      859
+     ],
+     "tier": "oriental",
+     "tierName": null,
+     "model": "oriental",
+     "modelName": "שטיח מזרחי",
+     "look": "S",
+     "lookName": "מרווה",
+     "layer": "assets/rugs/oriental-S/layer.png?h=d86c7dd02c",
+     "shadow": "assets/rugs/oriental-S/shadow.png?h=3b18ab8d20",
+     "light": null,
+     "thumb": "assets/rugs/oriental-S/thumb.jpg?h=203c0a26b4"
     }
    ]
   },
