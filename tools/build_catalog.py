@@ -136,6 +136,12 @@ def main(src: Path):
 
     catalog = {"room": "assets/room.png", "width": W, "height": H, "categories": cats}
     (ROOT / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1), encoding="utf-8")
+    # bump the version on the CSS/JS links so browsers fetch the new files
+    import time
+    idx = ROOT / "index.html"
+    v = time.strftime("%Y%m%d%H%M")
+    html = re.sub(r'(style\.css|app\.js)(\?v=\d+)?"', lambda m: f'{m.group(1)}?v={v}"', idx.read_text(encoding="utf-8"))
+    idx.write_text(html, encoding="utf-8")
     print(f"catalog.json: {sum(len(c['styles']) for c in cats)} styles in {len(cats)} categories")
 
 
