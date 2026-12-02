@@ -237,6 +237,82 @@
      "thumb": "assets/desks/b2-N/thumb.jpg?h=2fa0a9593c"
     },
     {
+     "id": "b2-F",
+     "bbox": [
+      566,
+      530,
+      837,
+      684
+     ],
+     "tier": "b2",
+     "tierName": "B2",
+     "model": "b2",
+     "modelName": "תחנת הולו",
+     "look": "F",
+     "lookName": "בהיר",
+     "layer": "assets/desks/b2-F/layer.png?h=4f40bf0659",
+     "shadow": "assets/desks/b2-F/shadow.png?h=f014005ba1",
+     "light": "assets/desks/b2-F/light.png?h=e5d80bb00b",
+     "thumb": "assets/desks/b2-F/thumb.jpg?h=6737c47e24"
+    },
+    {
+     "id": "b2-M",
+     "bbox": [
+      566,
+      530,
+      837,
+      684
+     ],
+     "tier": "b2",
+     "tierName": "B2",
+     "model": "b2",
+     "modelName": "תחנת הולו",
+     "look": "M",
+     "lookName": "כהה",
+     "layer": "assets/desks/b2-M/layer.png?h=f2341b0ad4",
+     "shadow": "assets/desks/b2-M/shadow.png?h=9a512bd21b",
+     "light": "assets/desks/b2-M/light.png?h=100f61241e",
+     "thumb": "assets/desks/b2-M/thumb.jpg?h=c5b0649612"
+    },
+    {
+     "id": "b2-T",
+     "bbox": [
+      566,
+      530,
+      837,
+      684
+     ],
+     "tier": "b2",
+     "tierName": "B2",
+     "model": "b2",
+     "modelName": "תחנת הולו",
+     "look": "T",
+     "lookName": "טרקוטה",
+     "layer": "assets/desks/b2-T/layer.png?h=69bd73a9a8",
+     "shadow": "assets/desks/b2-T/shadow.png?h=21e19e02c9",
+     "light": "assets/desks/b2-T/light.png?h=bae0aa07f1",
+     "thumb": "assets/desks/b2-T/thumb.jpg?h=217a56910b"
+    },
+    {
+     "id": "b2-S",
+     "bbox": [
+      566,
+      530,
+      837,
+      684
+     ],
+     "tier": "b2",
+     "tierName": "B2",
+     "model": "b2",
+     "modelName": "תחנת הולו",
+     "look": "S",
+     "lookName": "מרווה",
+     "layer": "assets/desks/b2-S/layer.png?h=5b1d318291",
+     "shadow": "assets/desks/b2-S/shadow.png?h=384565f58a",
+     "light": "assets/desks/b2-S/light.png?h=2520d4abd8",
+     "thumb": "assets/desks/b2-S/thumb.jpg?h=335d775856"
+    },
+    {
      "id": "b2-G",
      "bbox": [
       566,
