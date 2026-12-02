@@ -10,6 +10,10 @@
       "name": "שולחן עבודה",
       "order": 1,
       "default": "basic"
+    },
+    "rugs": {
+      "name": "שטיח",
+      "order": 0
     }
   },
   "tiers": {
@@ -48,5 +52,6 @@
     "K": "שיש"
   },
   "_exclude_comment": "Folders kept off the public site, e.g. an outdated final or an open licence question.",
-  "exclude": []
+  "exclude": [],
+  "_categories_comment": "order = draw order, low first; rugs go under everything. Folder names must match dev-assets (rugs/ assumed for the rug, check when it lands)."
 }
