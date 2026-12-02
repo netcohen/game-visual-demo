@@ -231,10 +231,124 @@
      "modelName": "שולחן קפטן",
      "look": "N",
      "lookName": "ניטרלי",
-     "layer": "assets/desks/b1-N/layer.png?h=82d7d24203",
+     "layer": "assets/desks/b1-N/layer.png?h=996721970a",
      "shadow": "assets/desks/b1-N/shadow.png?h=f308defaf8",
-     "light": "assets/desks/b1-N/light.png?h=a9f507ba23",
-     "thumb": "assets/desks/b1-N/thumb.jpg?h=17490d4dc5"
+     "light": "assets/desks/b1-N/light.png?h=02cc31da25",
+     "thumb": "assets/desks/b1-N/thumb.jpg?h=5a9259d049"
+    },
+    {
+     "id": "b1-F",
+     "bbox": [
+      561,
+      443,
+      843,
+      698
+     ],
+     "tier": "b1",
+     "tierName": "B1",
+     "model": "b1",
+     "modelName": "שולחן קפטן",
+     "look": "F",
+     "lookName": "בהיר",
+     "layer": "assets/desks/b1-F/layer.png?h=9d27664543",
+     "shadow": "assets/desks/b1-F/shadow.png?h=8cdc624f18",
+     "light": "assets/desks/b1-F/light.png?h=070f48a140",
+     "thumb": "assets/desks/b1-F/thumb.jpg?h=e510cdbcd4"
+    },
+    {
+     "id": "b1-M",
+     "bbox": [
+      561,
+      443,
+      843,
+      698
+     ],
+     "tier": "b1",
+     "tierName": "B1",
+     "model": "b1",
+     "modelName": "שולחן קפטן",
+     "look": "M",
+     "lookName": "כהה",
+     "layer": "assets/desks/b1-M/layer.png?h=3f1c880f51",
+     "shadow": "assets/desks/b1-M/shadow.png?h=2d88f7bc16",
+     "light": "assets/desks/b1-M/light.png?h=2d7205b877",
+     "thumb": "assets/desks/b1-M/thumb.jpg?h=4f093f3b87"
+    },
+    {
+     "id": "b1-T",
+     "bbox": [
+      561,
+      443,
+      843,
+      698
+     ],
+     "tier": "b1",
+     "tierName": "B1",
+     "model": "b1",
+     "modelName": "שולחן קפטן",
+     "look": "T",
+     "lookName": "טרקוטה",
+     "layer": "assets/desks/b1-T/layer.png?h=da20c7796d",
+     "shadow": "assets/desks/b1-T/shadow.png?h=ae05fe8087",
+     "light": "assets/desks/b1-T/light.png?h=b6111b3ef5",
+     "thumb": "assets/desks/b1-T/thumb.jpg?h=695cd7371c"
+    },
+    {
+     "id": "b1-S",
+     "bbox": [
+      561,
+      443,
+      843,
+      698
+     ],
+     "tier": "b1",
+     "tierName": "B1",
+     "model": "b1",
+     "modelName": "שולחן קפטן",
+     "look": "S",
+     "lookName": "מרווה",
+     "layer": "assets/desks/b1-S/layer.png?h=b42d5a1745",
+     "shadow": "assets/desks/b1-S/shadow.png?h=b0e2fd7f36",
+     "light": "assets/desks/b1-S/light.png?h=88c0d7b61c",
+     "thumb": "assets/desks/b1-S/thumb.jpg?h=afa3eb8526"
+    },
+    {
+     "id": "b1-X",
+     "bbox": [
+      561,
+      443,
+      843,
+      698
+     ],
+     "tier": "b1",
+     "tierName": "B1",
+     "model": "b1",
+     "modelName": "שולחן קפטן",
+     "look": "X",
+     "lookName": "מפת כוכבים",
+     "layer": "assets/desks/b1-X/layer.png?h=73fc4c8611",
+     "shadow": "assets/desks/b1-X/shadow.png?h=99ef4803ea",
+     "light": "assets/desks/b1-X/light.png?h=429d78904d",
+     "thumb": "assets/desks/b1-X/thumb.jpg?h=a8f8096f55"
+    },
+    {
+     "id": "b1-K",
+     "bbox": [
+      561,
+      443,
+      843,
+      698
+     ],
+     "tier": "b1",
+     "tierName": "B1",
+     "model": "b1",
+     "modelName": "שולחן קפטן",
+     "look": "K",
+     "lookName": "שיש",
+     "layer": "assets/desks/b1-K/layer.png?h=f0cbbcbf16",
+     "shadow": "assets/desks/b1-K/shadow.png?h=f20ebbe6b5",
+     "light": "assets/desks/b1-K/light.png?h=c245f906b2",
+     "thumb": "assets/desks/b1-K/thumb.jpg?h=6a17824c6d"
     },
     {
      "id": "b2-N",
