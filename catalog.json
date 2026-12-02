@@ -10,6 +10,12 @@
    "styles": [
     {
      "id": "basic",
+     "bbox": [
+      562,
+      456,
+      843,
+      675
+     ],
      "tier": "basic",
      "tierName": "בסיסי",
      "model": "basic",
@@ -30,6 +36,12 @@
    "styles": [
     {
      "id": "basic",
+     "bbox": [
+      854,
+      512,
+      1252,
+      623
+     ],
      "tier": "basic",
      "tierName": "בסיסי",
      "model": "basic",
@@ -43,6 +55,12 @@
     },
     {
      "id": "tier2_box-N",
+     "bbox": [
+      854,
+      520,
+      1252,
+      673
+     ],
      "tier": "tier2",
      "tierName": "רמה 2",
      "model": "box",
@@ -56,6 +74,12 @@
     },
     {
      "id": "tier2_box-F",
+     "bbox": [
+      854,
+      520,
+      1252,
+      673
+     ],
      "tier": "tier2",
      "tierName": "רמה 2",
      "model": "box",
@@ -69,6 +93,12 @@
     },
     {
      "id": "tier2_box-M",
+     "bbox": [
+      854,
+      520,
+      1252,
+      673
+     ],
      "tier": "tier2",
      "tierName": "רמה 2",
      "model": "box",
@@ -82,6 +112,12 @@
     },
     {
      "id": "tier2_bunk-N",
+     "bbox": [
+      853,
+      515,
+      1254,
+      677
+     ],
      "tier": "tier2",
      "tierName": "רמה 2",
      "model": "bunk",
@@ -95,6 +131,12 @@
     },
     {
      "id": "tier2_bunk-F",
+     "bbox": [
+      853,
+      515,
+      1253,
+      677
+     ],
      "tier": "tier2",
      "tierName": "רמה 2",
      "model": "bunk",
@@ -108,6 +150,12 @@
     },
     {
      "id": "tier2_bunk-M",
+     "bbox": [
+      853,
+      515,
+      1254,
+      677
+     ],
      "tier": "tier2",
      "tierName": "רמה 2",
      "model": "bunk",
@@ -121,6 +169,12 @@
     },
     {
      "id": "tier3_captain-N",
+     "bbox": [
+      853,
+      451,
+      1253,
+      676
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "captain",
@@ -134,6 +188,12 @@
     },
     {
      "id": "tier3_captain-F",
+     "bbox": [
+      853,
+      451,
+      1253,
+      676
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "captain",
@@ -147,6 +207,12 @@
     },
     {
      "id": "tier3_captain-M",
+     "bbox": [
+      853,
+      451,
+      1253,
+      676
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "captain",
@@ -160,6 +226,12 @@
     },
     {
      "id": "tier3_captain-T",
+     "bbox": [
+      853,
+      451,
+      1253,
+      675
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "captain",
@@ -173,6 +245,12 @@
     },
     {
      "id": "tier3_captain-S",
+     "bbox": [
+      853,
+      451,
+      1253,
+      676
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "captain",
@@ -186,6 +264,12 @@
     },
     {
      "id": "tier3_captain-G",
+     "bbox": [
+      853,
+      451,
+      1253,
+      676
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "captain",
@@ -199,6 +283,12 @@
     },
     {
      "id": "tier3_captain-X",
+     "bbox": [
+      853,
+      451,
+      1253,
+      676
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "captain",
@@ -212,6 +302,12 @@
     },
     {
      "id": "tier3_float-N",
+     "bbox": [
+      856,
+      520,
+      1249,
+      665
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float",
@@ -225,6 +321,12 @@
     },
     {
      "id": "tier3_float-F",
+     "bbox": [
+      856,
+      520,
+      1249,
+      665
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float",
@@ -238,6 +340,12 @@
     },
     {
      "id": "tier3_float-M",
+     "bbox": [
+      856,
+      520,
+      1249,
+      665
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float",
@@ -251,6 +359,12 @@
     },
     {
      "id": "tier3_float-T",
+     "bbox": [
+      856,
+      520,
+      1249,
+      665
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float",
@@ -264,6 +378,12 @@
     },
     {
      "id": "tier3_float-S",
+     "bbox": [
+      856,
+      520,
+      1249,
+      665
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float",
@@ -277,6 +397,12 @@
     },
     {
      "id": "tier3_float-G",
+     "bbox": [
+      856,
+      520,
+      1249,
+      665
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float",
@@ -290,6 +416,12 @@
     },
     {
      "id": "tier3_float-X",
+     "bbox": [
+      856,
+      520,
+      1249,
+      665
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float",
@@ -303,6 +435,12 @@
     },
     {
      "id": "tier3_float-pod-N",
+     "bbox": [
+      873,
+      475,
+      1215,
+      650
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float-pod",
@@ -316,6 +454,12 @@
     },
     {
      "id": "tier3_float-pod-F",
+     "bbox": [
+      873,
+      475,
+      1215,
+      650
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float-pod",
@@ -329,6 +473,12 @@
     },
     {
      "id": "tier3_float-pod-M",
+     "bbox": [
+      873,
+      475,
+      1215,
+      650
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float-pod",
@@ -342,6 +492,12 @@
     },
     {
      "id": "tier3_float-pod-T",
+     "bbox": [
+      873,
+      475,
+      1215,
+      650
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float-pod",
@@ -355,6 +511,12 @@
     },
     {
      "id": "tier3_float-pod-S",
+     "bbox": [
+      873,
+      475,
+      1215,
+      650
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float-pod",
@@ -368,6 +530,12 @@
     },
     {
      "id": "tier3_float-pod-G",
+     "bbox": [
+      873,
+      475,
+      1215,
+      650
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float-pod",
@@ -381,6 +549,12 @@
     },
     {
      "id": "tier3_float-pod-X",
+     "bbox": [
+      873,
+      475,
+      1215,
+      650
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "float-pod",
@@ -394,6 +568,12 @@
     },
     {
      "id": "tier3_shelter-N",
+     "bbox": [
+      857,
+      439,
+      1247,
+      671
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "shelter",
@@ -407,6 +587,12 @@
     },
     {
      "id": "tier3_shelter-F",
+     "bbox": [
+      856,
+      439,
+      1248,
+      671
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "shelter",
@@ -420,6 +606,12 @@
     },
     {
      "id": "tier3_shelter-M",
+     "bbox": [
+      857,
+      439,
+      1247,
+      671
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "shelter",
@@ -433,6 +625,12 @@
     },
     {
      "id": "tier3_shelter-T",
+     "bbox": [
+      857,
+      439,
+      1247,
+      671
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "shelter",
@@ -446,6 +644,12 @@
     },
     {
      "id": "tier3_shelter-S",
+     "bbox": [
+      857,
+      439,
+      1248,
+      672
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "shelter",
@@ -459,6 +663,12 @@
     },
     {
      "id": "tier3_shelter-G",
+     "bbox": [
+      857,
+      439,
+      1247,
+      671
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "shelter",
@@ -472,6 +682,12 @@
     },
     {
      "id": "tier3_shelter-X",
+     "bbox": [
+      857,
+      439,
+      1247,
+      671
+     ],
      "tier": "tier3",
      "tierName": "רמה 3",
      "model": "shelter",

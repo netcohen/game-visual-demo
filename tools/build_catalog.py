@@ -108,8 +108,10 @@ def main(src: Path):
 
             tier, model, look = parse(cat, rel)
             base = f"assets/{cat}/{sid}/"
+            bb = layer.split()[3].point(lambda a: 255 if a > 24 else 0).getbbox()
             styles.append({
                 "id": sid,
+                "bbox": list(bb),
                 "tier": tier,
                 "tierName": names["tiers"].get(tier, tier),
                 "model": model,

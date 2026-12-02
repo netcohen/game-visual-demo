@@ -140,3 +140,47 @@ main {
 .style span { padding: 4px 6px 5px; text-align: center; }
 .style:hover { border-color: var(--line); background: #232b35; }
 .style.current { border-color: var(--accent); }
+
+#scroller { width: 100%; display: flex; justify-content: center; }
+.hint-touch { display: none; }
+
+/* portrait phone: the room fills the height and scrolls sideways (as in the game, meeting 4);
+   the style menu opens as a sheet from the bottom */
+@media (orientation: portrait) and (max-width: 900px) {
+  header { padding: 8px 12px 6px; gap: 10px; flex-wrap: wrap; }
+  header h1 { font-size: 16px; }
+  header .hint { display: none; }
+  .hint-touch { display: block; margin: 0; color: var(--muted); font-size: 13px; }
+
+  main { padding: 0; }
+  #scroller {
+    display: block;
+    flex: 1;
+    min-height: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  #scroller::-webkit-scrollbar { display: none; }
+  #stage { width: auto; height: 100%; }
+  #room { border-radius: 0; }
+  #caption { margin: 6px 12px 10px; font-size: 13px; }
+
+  #menu {
+    left: 0 !important;
+    right: 0;
+    bottom: 0;
+    top: auto !important;
+    width: 100%;
+    height: 50dvh;
+    max-height: 50dvh;
+    border-radius: 14px 14px 0 0;
+    border-bottom: 0;
+  }
+  /* with the sheet open the room shrinks into the top half, so the piece stays in view */
+  body.sheet-open main { padding-bottom: 50dvh; }
+  body.sheet-open #caption { display: none; }
+  .grid { grid-template-columns: repeat(3, 1fr); }
+  #menu-close { font-size: 28px; padding: 4px 10px; }
+}

@@ -11,6 +11,8 @@
   const menu = document.getElementById("menu");
   const menuTitle = document.getElementById("menu-title");
   const menuBody = document.getElementById("menu-body");
+  const scroller = document.getElementById("scroller");
+  const portrait = window.matchMedia("(orientation: portrait) and (max-width: 900px)");
 
   const ALPHA_HIT = 40; // a pixel counts as part of a piece above this opacity
 
@@ -147,11 +149,15 @@
       menuBody.appendChild(sec);
     }
     menu.hidden = false;
+    document.body.classList.add("sheet-open");
     placeMenu(evt);
+    const b = styleOf(c, current[catId]).bbox;
+    requestAnimationFrame(() => centreOn(b[0], b[2], false));
     menuBody.querySelector(".current")?.scrollIntoView({ block: "nearest" });
   }
 
   function placeMenu(evt) {
+    if (portrait.matches) return; // bottom sheet, placed by CSS
     const m = menu.getBoundingClientRect();
     const pad = 16;
     // open at the far side of the screen from the piece, so the piece stays in view
@@ -163,9 +169,25 @@
     menu.style.top = top + "px";
   }
 
+  // portrait: scroll sideways so the given room x range is centred
+  function centreOn(x0, x1, smooth) {
+    if (!portrait.matches) return;
+    const scale = canvas.clientWidth / W;
+    const target = ((x0 + x1) / 2) * scale - scroller.clientWidth / 2;
+    scroller.scrollTo({ left: target, behavior: smooth ? "smooth" : "auto" });
+  }
+  function centreOnFurniture(smooth) {
+    const boxes = cats().map((c) => styleOf(c, current[c.id]).bbox);
+    centreOn(Math.min(...boxes.map((b) => b[0])), Math.max(...boxes.map((b) => b[2])), smooth);
+  }
+
   function closeMenu() {
     menu.hidden = true;
     menuCat = null;
+    if (document.body.classList.contains("sheet-open")) {
+      document.body.classList.remove("sheet-open");
+      requestAnimationFrame(() => centreOnFurniture(false));
+    }
   }
 
   async function choose(catId, styleId) {
@@ -173,6 +195,8 @@
     menuBody.querySelectorAll(".style").forEach((b) => b.classList.toggle("current", b.dataset.id === styleId));
     writeHash();
     await draw();
+    const b = styleOf(cats().find((c) => c.id === catId), styleId).bbox;
+    centreOn(b[0], b[2], true);
   }
 
   // ---- events
@@ -209,6 +233,8 @@
       room = await loadImage(catalog.room);
       readHash();
       await draw();
+      centreOnFurniture(false);
+      portrait.addEventListener("change", () => centreOnFurniture(false));
       // warm the cache for the rest in the background, so switching feels instant
       for (const c of cats()) for (const s of c.styles) await loadStyle(c, s).catch(() => {});
     } catch (e) {

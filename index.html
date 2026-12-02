@@ -11,12 +11,15 @@
 <header>
   <h1>חדר השחקן</h1>
   <p class="hint">לחצו על רהיט כדי לראות את שאר הסגנונות שלו</p>
+  <p class="hint-touch">הקישו על רהיט כדי להחליף סגנון · גללו הצידה</p>
 </header>
 
 <main>
-  <div id="stage">
-    <canvas id="room" width="1536" height="864" aria-label="חדר השחקן עם הריהוט"></canvas>
-    <div id="loading">טוען…</div>
+  <div id="scroller" dir="ltr">
+    <div id="stage">
+      <canvas id="room" width="1536" height="864" aria-label="חדר השחקן עם הריהוט"></canvas>
+      <div id="loading">טוען…</div>
+    </div>
   </div>
   <p id="caption"></p>
 </main>
