@@ -197,6 +197,82 @@
      "shadow": "assets/desks/a2-T/shadow.png?h=f267c88a13",
      "light": "assets/desks/a2-T/light.png?h=b7d3c73b7f",
      "thumb": "assets/desks/a2-T/thumb.jpg?h=752b10f264"
+    },
+    {
+     "id": "a2-S",
+     "bbox": [
+      562,
+      484,
+      843,
+      676
+     ],
+     "tier": "a2",
+     "tierName": "A2",
+     "model": "a2",
+     "modelName": "עמדת נווט",
+     "look": "S",
+     "lookName": "מרווה",
+     "layer": "assets/desks/a2-S/layer.png?h=fdc29851bb",
+     "shadow": "assets/desks/a2-S/shadow.png?h=bc2c47fa63",
+     "light": "assets/desks/a2-S/light.png?h=9b9ee6326f",
+     "thumb": "assets/desks/a2-S/thumb.jpg?h=ee08f8539e"
+    },
+    {
+     "id": "b2-N",
+     "bbox": [
+      566,
+      530,
+      837,
+      684
+     ],
+     "tier": "b2",
+     "tierName": "B2",
+     "model": "b2",
+     "modelName": "תחנת הולו",
+     "look": "N",
+     "lookName": "ניטרלי",
+     "layer": "assets/desks/b2-N/layer.png?h=080e8ae986",
+     "shadow": "assets/desks/b2-N/shadow.png?h=697706fff6",
+     "light": "assets/desks/b2-N/light.png?h=f671c99257",
+     "thumb": "assets/desks/b2-N/thumb.jpg?h=2fa0a9593c"
+    },
+    {
+     "id": "b2-G",
+     "bbox": [
+      566,
+      530,
+      837,
+      684
+     ],
+     "tier": "b2",
+     "tierName": "B2",
+     "model": "b2",
+     "modelName": "תחנת הולו",
+     "look": "G",
+     "lookName": "גלקסיות",
+     "layer": "assets/desks/b2-G/layer.png?h=f08e6ed0b7",
+     "shadow": "assets/desks/b2-G/shadow.png?h=7272f06c2c",
+     "light": "assets/desks/b2-G/light.png?h=0c718e68fd",
+     "thumb": "assets/desks/b2-G/thumb.jpg?h=c1e1f29d95"
+    },
+    {
+     "id": "b2-X",
+     "bbox": [
+      566,
+      530,
+      837,
+      684
+     ],
+     "tier": "b2",
+     "tierName": "B2",
+     "model": "b2",
+     "modelName": "תחנת הולו",
+     "look": "X",
+     "lookName": "מפת כוכבים",
+     "layer": "assets/desks/b2-X/layer.png?h=f08e6ed0b7",
+     "shadow": "assets/desks/b2-X/shadow.png?h=96f8f2b749",
+     "light": "assets/desks/b2-X/light.png?h=e1d6bac7bc",
+     "thumb": "assets/desks/b2-X/thumb.jpg?h=c562b6fe89"
     }
    ]
   },
