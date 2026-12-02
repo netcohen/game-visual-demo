@@ -123,23 +123,80 @@
      "thumb": "assets/desks/a1-S/thumb.jpg?h=e89f49a2f8"
     },
     {
-     "id": "b1-N",
+     "id": "a2-N",
      "bbox": [
-      561,
-      453,
+      562,
+      484,
       843,
-      698
+      676
      ],
-     "tier": "b1",
-     "tierName": "B1",
-     "model": "b1",
-     "modelName": "שולחן קפטן",
+     "tier": "a2",
+     "tierName": "A2",
+     "model": "a2",
+     "modelName": "עמדת נווט",
      "look": "N",
      "lookName": "ניטרלי",
-     "layer": "assets/desks/b1-N/layer.png?h=78125b7698",
-     "shadow": "assets/desks/b1-N/shadow.png?h=552d30b685",
-     "light": "assets/desks/b1-N/light.png?h=c05cd02f1d",
-     "thumb": "assets/desks/b1-N/thumb.jpg?h=39500189ed"
+     "layer": "assets/desks/a2-N/layer.png?h=0ca8fade96",
+     "shadow": "assets/desks/a2-N/shadow.png?h=6bf084d86b",
+     "light": "assets/desks/a2-N/light.png?h=9c0ddf3144",
+     "thumb": "assets/desks/a2-N/thumb.jpg?h=72c92e8c72"
+    },
+    {
+     "id": "a2-F",
+     "bbox": [
+      562,
+      484,
+      843,
+      676
+     ],
+     "tier": "a2",
+     "tierName": "A2",
+     "model": "a2",
+     "modelName": "עמדת נווט",
+     "look": "F",
+     "lookName": "בהיר",
+     "layer": "assets/desks/a2-F/layer.png?h=e2ed66dba8",
+     "shadow": "assets/desks/a2-F/shadow.png?h=513a5c9baa",
+     "light": "assets/desks/a2-F/light.png?h=84ec710794",
+     "thumb": "assets/desks/a2-F/thumb.jpg?h=162a2f85ba"
+    },
+    {
+     "id": "a2-M",
+     "bbox": [
+      562,
+      484,
+      843,
+      676
+     ],
+     "tier": "a2",
+     "tierName": "A2",
+     "model": "a2",
+     "modelName": "עמדת נווט",
+     "look": "M",
+     "lookName": "כהה",
+     "layer": "assets/desks/a2-M/layer.png?h=1ed05e8fca",
+     "shadow": "assets/desks/a2-M/shadow.png?h=19e792d419",
+     "light": "assets/desks/a2-M/light.png?h=99c1463036",
+     "thumb": "assets/desks/a2-M/thumb.jpg?h=c56f9c5bd8"
+    },
+    {
+     "id": "a2-T",
+     "bbox": [
+      562,
+      484,
+      843,
+      676
+     ],
+     "tier": "a2",
+     "tierName": "A2",
+     "model": "a2",
+     "modelName": "עמדת נווט",
+     "look": "T",
+     "lookName": "טרקוטה",
+     "layer": "assets/desks/a2-T/layer.png?h=b06606731e",
+     "shadow": "assets/desks/a2-T/shadow.png?h=f267c88a13",
+     "light": "assets/desks/a2-T/light.png?h=b7d3c73b7f",
+     "thumb": "assets/desks/a2-T/thumb.jpg?h=752b10f264"
     }
    ]
   },

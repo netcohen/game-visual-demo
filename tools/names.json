@@ -32,7 +32,8 @@
     "beds/shelter": "מיטת מחסה",
     "desks/basic": "שולחן מתקפל ומחשב",
     "desks/b1": "שולחן קפטן",
-    "desks/a1": "עמדת מהנדס"
+    "desks/a1": "עמדת מהנדס",
+    "desks/a2": "עמדת נווט"
   },
   "looks": {
     "N": "ניטרלי",
@@ -43,6 +44,8 @@
     "G": "גלקסיות",
     "X": "מפת כוכבים"
   },
-  "_exclude_comment": "Folders kept off the public site, e.g. while a licence question is open. (beds/basic, Gemini base: cleared for display by Shai 2.12.)",
-  "exclude": []
+  "_exclude_comment": "Folders kept off the public site. desks/b1-N: outdated (screen moved after c8e30e7), back when the new finals land.",
+  "exclude": [
+    "desks/b1-N"
+  ]
 }
